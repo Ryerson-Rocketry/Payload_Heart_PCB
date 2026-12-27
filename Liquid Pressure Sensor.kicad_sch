@@ -735,6 +735,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(junction
 		(at 85.09 24.13)
@@ -755,22 +870,16 @@
 		(uuid "972109a0-e221-46a7-94f4-4cea99c8f53d")
 	)
 	(junction
+		(at 55.88 24.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a62dbb76-9919-45de-90bc-d937b40a9f63")
+	)
+	(junction
 		(at 71.12 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba8424df-1f15-4054-8b65-e444a4ff682c")
-	)
-	(junction
-		(at 71.12 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cf334076-ea51-45dc-8446-854533dac7af")
-	)
-	(junction
-		(at 85.09 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7953aa0-edb6-42a0-8bf6-754a2fee44ef")
 	)
 	(wire
 		(pts
@@ -804,6 +913,16 @@
 	)
 	(wire
 		(pts
+			(xy 55.88 24.13) (xy 55.88 25.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "379ff12e-6475-48cf-8768-9784baeb4f40")
+	)
+	(wire
+		(pts
 			(xy 50.8 34.29) (xy 50.8 39.37)
 		)
 		(stroke
@@ -824,16 +943,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 46.99) (xy 85.09 39.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3fca1920-11ce-42a3-a61f-2dd05911a210")
-	)
-	(wire
-		(pts
 			(xy 46.99 33.02) (xy 46.99 36.83)
 		)
 		(stroke
@@ -841,26 +950,6 @@
 			(type default)
 		)
 		(uuid "447d8e1c-2c59-4899-8766-f415b6dbf69a")
-	)
-	(wire
-		(pts
-			(xy 71.12 25.4) (xy 71.12 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "46f41392-529d-4410-99e4-94eceedde9cd")
-	)
-	(wire
-		(pts
-			(xy 85.09 46.99) (xy 85.09 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4edb5cb6-e8db-4c8e-b79d-f22173a3be8c")
 	)
 	(wire
 		(pts
@@ -894,23 +983,23 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 25.4) (xy 71.12 25.4)
+			(xy 71.12 48.26) (xy 41.91 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6243be3c-2b31-462b-a1bd-7ee718dab36e")
+		(uuid "67e5af0f-5bd7-4e28-869c-9ddd8faf3720")
 	)
 	(wire
 		(pts
-			(xy 71.12 46.99) (xy 85.09 46.99)
+			(xy 85.09 39.37) (xy 85.09 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6e798bd8-a717-4f74-90ee-9c6255fec103")
+		(uuid "6af7fe80-c75b-40a5-818d-21146b374e9e")
 	)
 	(wire
 		(pts
@@ -924,13 +1013,23 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 24.13) (xy 71.12 24.13)
+			(xy 46.99 24.13) (xy 55.88 24.13)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "85379423-b058-4bef-b502-35facd3e2955")
+	)
+	(wire
+		(pts
+			(xy 55.88 24.13) (xy 71.12 24.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85403938-a133-4a4b-b6e8-00d61cfc8b32")
 	)
 	(wire
 		(pts
@@ -964,7 +1063,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 24.13) (xy 71.12 25.4)
+			(xy 71.12 24.13) (xy 71.12 26.67)
 		)
 		(stroke
 			(width 0)
@@ -1004,16 +1103,6 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 48.26) (xy 41.91 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ccae9ab1-6f99-4c59-b251-8a343cd3e88b")
-	)
-	(wire
-		(pts
 			(xy 46.99 25.4) (xy 46.99 24.13)
 		)
 		(stroke
@@ -1021,6 +1110,16 @@
 			(type default)
 		)
 		(uuid "d15761d9-b8ad-41b3-b8f8-84bbce61347d")
+	)
+	(wire
+		(pts
+			(xy 71.12 46.99) (xy 71.12 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d90df3b3-f3ac-4486-a85e-187c9c7d9ca1")
 	)
 	(wire
 		(pts
@@ -1327,6 +1426,84 @@
 			(project "Liquid Pressure Sensor"
 				(path "/02985ce2-7f3c-4dfc-8cc8-7afd3fa02792"
 					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 85.09 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d6fb528-2ee1-4121-b05f-c405992c4e7e")
+		(property "Reference" "#PWR01"
+			(at 85.09 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 85.09 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 85.09 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 85.09 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 85.09 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9ac5107d-0f02-4b71-8cee-f25b80a03442")
+		)
+		(instances
+			(project "Liquid Pressure Sensor"
+				(path "/02985ce2-7f3c-4dfc-8cc8-7afd3fa02792"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
